@@ -4,7 +4,7 @@ React + TypeScript로 만든 할 일 관리 웹 애플리케이션입니다.
 
 ## 스크린샷
 
-> 개발 서버 실행 후 `http://localhost:5173` 에서 확인할 수 있습니다.
+![Todo App 화면](public/screenshot.png)
 
 ## 주요 기능
 
